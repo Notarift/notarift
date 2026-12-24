@@ -6,4 +6,4 @@
 [![Noterium Repo](https://github-stats-extended.vercel.app/api/pin/?username=Notarift&repo=Noterium&theme=dark_github_repocard)]([https://notarift.pages.dev](https://github.com/Notarift/Noterium))
 
 # Next Projects
-[![Nodium Repo](https://github-stats-extended.vercel.app/api/pin/?username=Notarift&repo=Nodexium&theme=dark_github_repocard)]([https://notarift.pages.dev](https://github.com/Notarift/Nodium))
+[![Nodium Repo](https://github-stats-extended.vercel.app/api/pin/?username=Notarift&repo=Nodium&theme=dark_github_repocard)]([https://notarift.pages.dev](https://github.com/Notarift/Nodium))
